@@ -1,0 +1,7 @@
+INFO  Server started
+INFO  User Alice logged in
+ERROR Failed to load config
+INFO  Retrying...
+WARN  Deprecated API used
+ERROR Timeout while connecting to DB
+INFO  Server running
